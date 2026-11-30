@@ -1,0 +1,85 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1e202a;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.main {
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.main h1 {
+    font-size: 28px;
+}
+
+.main p {
+    color: gray;
+    margin-top: 10px;
+}
+
+
+
+.followers {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+
+}
+
+.soc {
+    background-color: #252b43;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 5px;
+    border-top: 4px solid #198ff5;
+    width: 300px;
+    height: 200px;
+}
+
+.soc h1 {
+    font-size: 50px;
+}
+.overview{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+
+}
+.activity {
+    background-color: #252b43;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 5px;
+    border-top: 4px solid #198ff5;
+    width: 300px;
+    height: 200px;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .followers {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .main {
+        width: 90%;
+    }
+
+    .followers {
+        grid-template-columns: 1fr;
+    }
+}
